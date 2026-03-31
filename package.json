@@ -1,0 +1,27 @@
+{
+  "name": "eu-legal-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for AI agents — EU VAT rates, GDPR articles, EUR-Lex regulation search, and EU company VAT validation. Free, no API key.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "eu-legal-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "eu", "legal", "vat", "gdpr", "regulation", "eur-lex", "compliance", "ai-agent"],
+  "files": ["dist", "README.md", "package.json"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
